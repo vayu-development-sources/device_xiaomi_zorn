@@ -540,4 +540,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.miui.notch=1 \
-    ro.product.mod_device=zorn
+    ro.product.mod_device=houji_global
+
+# MiuiCamera: bypass built-in SDK version compatibility cap
+PRODUCT_PROPERTY_OVERRIDES += \
+    debug.camera.compatsdk.enable=true
