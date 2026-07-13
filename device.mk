@@ -540,8 +540,10 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_SYSTEM_PROPERTIES += \
     ro.miui.notch=1 \
-    ro.product.mod_device=houji_global
-
-# MiuiCamera: bypass built-in SDK version compatibility cap
-PRODUCT_PROPERTY_OVERRIDES += \
+    ro.product.mod_device=houji_global \
     debug.camera.compatsdk.enable=true
+
+# AxQuickLook requires a newer AxPlatformClient API not present in
+# this vendor/addons snapshot (missing StateCallback, AxFeatureState,
+# executor-based registerCallback); disable until that API lands.
+PRODUCT_PACKAGES -= AxQuickLook
