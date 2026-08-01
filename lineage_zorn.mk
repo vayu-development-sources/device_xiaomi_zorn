@@ -26,6 +26,10 @@ SAKURA_OFFICIAL := false
 SAKURA_MAINTAINER := ArmSM
 SAKURA_BUILD_TYPE := gapps
 
+# MIUI CameraOpt system service
+PRODUCT_SYSTEM_SERVER_JARS += miui-cameraopt
+DISABLE_DEXPREOPT_CHECK := true
+
 # bootanimation
 TARGET_BOOT_ANIMATION_RES := 1440
 
